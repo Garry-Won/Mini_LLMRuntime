@@ -1,0 +1,9 @@
+Linux 6.18.58.1-microsoft-standard-WSL2
+Model name:                              Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Tue_Dec_16_07:23:41_PM_PST_2025
+Cuda compilation tools, release 13.1, V13.1.115
+Build cuda_13.1.r13.1/compiler.37061995_0
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 3060 Laptop GPU, 591.86, 6144 MiB

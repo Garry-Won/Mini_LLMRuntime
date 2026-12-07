@@ -1,0 +1,13 @@
+/build/
+/.venv/
+/.venvs/
+/.env
+/.env.*
+__pycache__/
+*.pyc
+*.o
+*.a
+*.exe
+*.bin
+*.safetensors
+*.gguf
